@@ -1,0 +1,16 @@
+# .security/deploy-branches.yaml
+# Declares every branch and tag this repo deploys from, so security scanners cover them.
+# Standard: https://claude.ai/artifact/H7DKHSRhRCXXKM4tprRVb5
+schema_version: 1
+
+owner:
+  team: "observo"
+  contact: "#ask-data-pipelines"
+last_reviewed: 2026-12-23
+
+# Observo shared install scripts; deploys from the default branch.
+deploys_from_default_branch: true
+
+deploy_refs: []
+
+exclude_refs: []
